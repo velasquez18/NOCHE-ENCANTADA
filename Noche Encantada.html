@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Noche Encantada — Perfume</title>
+  <style>
+    :root{
+      --bg:#0b0b0c;
+      --card:#ffffff;
+      --accent:#0d0d0f;
+      --muted:#666;
+      --headline:#111;
+      --container-width:1000px;
+      font-family: "Georgia", "Times New Roman", serif;
+    }
+
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      background: linear-gradient(180deg,#0f0f10 0%, #070708 100%);
+      color:var(--headline);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.7;
+    }
+
+    header{
+      background:transparent;
+      padding:28px 16px;
+      display:flex;
+      justify-content:center;
+      border-bottom:1px solid rgba(255,255,255,0.03);
+      position:sticky;
+      top:0;
+      z-index:20;
+    }
+    .nav{
+      width:100%;
+      max-width:var(--container-width);
+      display:flex;
+      align-items:center;
+      gap:16px;
+      justify-content:space-between;
+    }
+    .brand{
+      color:#fff;
+      font-weight:700;
+      letter-spacing:1px;
+    }
+    nav a{
+      color:rgba(255,255,255,0.9);
+      text-decoration:none;
+      margin-left:8px;
+      font-size:0.95rem;
+    }
+    .hero{
+      max-width:var(--container-width);
+      margin:40px auto;
+      padding:40px;
+      background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      border-radius:12px;
+      color:#fff;
+      display:grid;
+      grid-template-columns: 1fr 360px;
+      gap:28px;
+      align-items:center;
+    }
+    .hero h1{
+      margin:0 0 10px 0;
+      font-size:2.2rem;
+      letter-spacing:0.6px;
+    }
+    .hero p.lead{
+      color: #dcdcdc;
+      margin:0 0 20px 0;
+    }
+    .cta{
+      display:flex;
+      gap:8px;
+    }
+    .btn{
+      padding:10px 14px;
+      border-radius:8px;
+      border:0;
+      cursor:pointer;
+      font-weight:600;
+    }
+    .btn-primary{ background:#e8c4d8; color:#111;}
+    .btn-ghost{ background:transparent; color:#fff; border:1px solid rgba(255,255,255,0.08);}
+
+    .bottle{
+      background: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.01));
+      border-radius:10px;
+      padding:18px;
+      text-align:center;
+      color: #fff;
+    }
+    .bottle .price{
+      font-weight:700;
+      font-size:1.2rem;
+      margin-top:12px;
+    }
+
+    main{
+      max-width:var(--container-width);
+      margin:28px auto;
+      padding:0 16px 80px;
+    }
+
+    section.card{
+      background:var(--card);
+      border-radius:10px;
+      padding:28px;
+      margin-bottom:18px;
+      box-shadow: 0 6px 18px rgba(2,2,2,0.25);
+      color:#111;
+    }
+    section.card h2{
+      margin-top:0;
+      font-size:1.15rem;
+      text-align:center;
+      font-weight:700;
+    }
+
+    .two-col{
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap:20px;
+    }
+
+    ul.check{
+      padding-left:18px;
+    }
+
+    table{
+      width:100%;
+      border-collapse:collapse;
+      margin-top:12px;
+      font-family:inherit;
+    }
+    table th, table td{
+      border:1px solid #ddd;
+      padding:8px 10px;
+      text-align:left;
+      font-size:0.95rem;
+    }
+    table th{
+      background:#f5f5f5;
+      font-weight:700;
+    }
+
+    footer{
+      color:#ddd;
+      text-align:center;
+      margin:30px 0 60px;
+      font-size:0.9rem;
+    }
+
+    @media (max-width:900px){
+      .hero{ grid-template-columns: 1fr; text-align:left; }
+      .two-col{ grid-template-columns:1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav" role="navigation" aria-label="Main navigation">
+      <div class="brand">Noche Encantada</div>
+      <nav>
+        <a href="#justificacion">Justificación</a>
+        <a href="#objetivos">Objetivos</a>
+        <a href="#clientela">Clientela</a>
+        <a href="#precio">Precio</a>
+        <a href="#promocion">Promoción</a>
+        <a href="#utilidad">Utilidad</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div>
+      <h1 id="hero-title">Noche Encantada</h1>
+      <p class="lead">Una fragancia nocturna que combina misterio, sofisticación y un toque de magia. Diseñada para la mujer moderna que busca elegancia y distinción en sus noches especiales.</p>
+
+      <div class="cta">
+        <button class="btn btn-primary" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Contactar</button>
+        <a class="btn btn-ghost" href="#promocion">Ver promoción</a>
+      </div>
+    </div>
+
+    <div class="bottle" aria-hidden="false">
+      <div style="font-size:0.95rem; opacity:0.9">Fragancia de alta gama</div>
+      <div style="font-size:2.6rem; font-weight:800; margin-top:14px">Noche Encantada</div>
+      <div class="price">Precio sugerido: <strong>120.000 COP</strong></div>
+      <div style="margin-top:10px; font-size:0.85rem; color:#e6dfe6">Lujo accesible para eventos nocturnos</div>
+    </div>
+  </section>
+
+  <main>
+    <section id="justificacion" class="card" aria-labelledby="just-title">
+      <h2 id="just-title">Justificación</h2>
+      <p><strong>"Noche Encantada"</strong> ha sido creada para llenar un vacío en el mercado de fragancias nocturnas: una opción que combina misterio, sofisticación y un toque de magia. Inspirada en la belleza y el misterio de una noche estrellada, utiliza una mezcla única de notas florales y amaderadas que evocan elegancia y atracción irresistible.</p>
+
+      <p>Esta fragancia está diseñada para la mujer moderna que busca un aroma inolvidable en sus momentos más especiales, ofreciendo una experiencia sensorial completa y una proyección envolvente. Además, responde a la demanda de perfumes que son experiencias, no solo productos.</p>
+    </section>
+
+    <section id="objetivos" class="card" aria-labelledby="obj-title">
+      <h2 id="obj-title">Objetivos</h2>
+
+      <h3>Objetivo general</h3>
+      <p>Posicionar el perfume como la fragancia de elección para mujeres que buscan combinar elegancia, misterio y sofisticación en sus eventos nocturnos.</p>
+
+      <h4>Objetivos específicos</h4>
+      <ul class="check">
+        <li>Incrementar el reconocimiento de marca mediante campañas en redes sociales, colaboraciones con influencers y eventos exclusivos, con el objetivo de aumentar el reconocimiento en un 30% durante el primer año.</li>
+        <li>Fomentar la experiencia del cliente con programas de fidelización y muestras gratuitas en tiendas y eventos, buscando una tasa de conversión del 25% de muestras a compras efectivas.</li>
+        <li>Establecer presencia en al menos 50 puntos de venta clave, incluyendo tiendas de lujo y plataformas de comercio electrónico en los primeros seis meses.</li>
+      </ul>
+    </section>
+
+    <section id="trabajo" class="card" aria-labelledby="trab-title">
+      <h2 id="trab-title">En qué consiste mi trabajo</h2>
+      <div class="two-col">
+        <div>
+          <p><strong>Desarrollo de estrategia de marca:</strong> diseñar e implementar estrategias de marketing para posicionar el perfume en el mercado de alta gama.</p>
+          <p><strong>Promoción y publicidad:</strong> planear campañas digitales y tradicionales, colaboraciones con influencers y eventos exclusivos que reflejen el lujo de la fragancia.</p>
+        </div>
+        <div>
+          <p><strong>Producción:</strong> seleccionar y combinar cuidadosamente los ingredientes para asegurar calidad y duración.</p>
+          <p><strong>Comercialización:</strong> desarrollar estrategias de lanzamiento, distribución y precios para ofrecer una opción de lujo y exclusividad.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="clientela" class="card" aria-labelledby="cli-title">
+      <h2 id="cli-title">Cómo es mi clientela</h2>
+      <p>La clientela de "Noche Encantada" es diversa pero unida por su amor por la noche, el empoderamiento y la búsqueda de una fragancia moderna y sofisticada. El público objetivo principal son personas entre <strong>25 y 45 años</strong> con vida activa que asisten a eventos nocturnos y buscan elegancia y distinción.</p>
+
+      <p>Incluye mujeres seguras y empoderadas, amantes de la vida nocturna y personas que siguen tendencias contemporáneas. También atrae a quienes buscan una fragancia de alta calidad, accesible pero premium en posicionamiento.</p>
+    </section>
+
+    <section id="precio" class="card" aria-labelledby="precio-title">
+      <h2 id="precio-title">Precio del producto</h2>
+      <p>El precio sugerido de <strong>"Noche Encantada"</strong> se ha fijado en <strong>120.000 COP</strong>, posicionándolo en el segmento de gama media-alta. Esta cifra se basa en un análisis de mercado y busca reflejar calidad y exclusividad sin alejar al público que busca lujo accesible.</p>
+
+      <p>La estrategia de precios considera la competencia directa y busca ofrecer una opción premium a un costo ligeramente inferior al de marcas de lujo consolidadas.</p>
+    </section>
+
+    <section id="promocion" class="card" aria-labelledby="prom-title">
+      <h2 id="prom-title">Promoción y publicidad</h2>
+      <p>La promoción se basa en una estrategia integral que combina medios digitales y tradicionales. Se lanzará una campaña intensa en redes sociales (Instagram y Facebook) y colaboración con influencers que encarnen el misterio y la sofisticación del producto.</p>
+
+      <p>Además, se planifican eventos exclusivos de lanzamiento en tiendas de lujo y puntos de venta clave, con distribución de muestras gratuitas para fomentar la prueba del producto y convertir muestras en ventas efectivas. También se complementará la estrategia con publicidad en revistas especializadas y medios impresos.</p>
+    </section>
+
+    <section id="competencia" class="card" aria-labelledby="comp-title">
+      <h2 id="comp-title">Investigación de la competencia</h2>
+      <p>Se realizó un estudio del mercado de fragancias nocturnas. Marcas como Chanel y Dior representan competencia directa en posicionamiento premium; por ello la propuesta busca diferenciarse por una experiencia sensorial única y un precio accesible frente a dichas marcas.</p>
+
+      <p>La distribución estratégica (tiendas físicas y plataformas online) y las campañas con influencers son pilares para competir y ganar visibilidad en el segmento objetivo.</p>
+    </section>
+
+    <section id="utilidad" class="card" aria-labelledby="util-title">
+      <h2 id="util-title">Utilidad esperada y datos clave</h2>
+
+      <p>El producto tiene como objetivo proporcionar una experiencia sensorial única a consumidores que buscan exclusividad y sofisticación. El público objetivo se caracteriza por detalles y estilo; la fragancia pretende convertirse en una parte esencial del estilo personal en eventos y actividades sociales.</p>
+
+      <table aria-label="Datos actuales y esperados">
+        <thead>
+          <tr>
+            <th>Indicador</th>
+            <th>Datos actuales</th>
+            <th>Datos esperados</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Porcentaje de participación en el mercado</td>
+            <td>30%</td>
+            <td>50%</td>
+          </tr>
+          <tr>
+            <td>Volumen de ventas en unidades</td>
+            <td>600</td>
+            <td>720</td>
+          </tr>
+          <tr>
+            <td>Volumen de ventas (pesos)</td>
+            <td>$ 12.000.000</td>
+            <td>$ 14.400.000</td>
+          </tr>
+          <tr>
+            <td>Costos totales de producción o mercancía vendida</td>
+            <td>$144.000.000</td>
+            <td>$500.000.000</td>
+          </tr>
+          <tr>
+            <td>Gastos de administración</td>
+            <td>$10.000.000</td>
+            <td>$20.000.000</td>
+          </tr>
+          <tr>
+            <td>Gastos de venta y distribución</td>
+            <td>$220.000.000</td>
+            <td>$440.000.000</td>
+          </tr>
+          <tr>
+            <td>Gastos de producción y divulgación</td>
+            <td>$30.000.000</td>
+            <td>$50.000.000</td>
+          </tr>
+          <tr>
+            <td>Gastos financieros</td>
+            <td>$5.000.000</td>
+            <td>$7.000.000</td>
+          </tr>
+          <tr>
+            <td>Utilidad</td>
+            <td>$421.000.000</td>
+            <td>$334.000.000</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="contact" class="card" aria-labelledby="contact-title">
+      <h2 id="contact-title">Contacto</h2>
+      <p>¿Quieres que adapte el diseño, agregue imágenes (botella, logo) o convierta esto a Google Sites? Escríbeme lo que necesites y lo ajusto.</p>
+
+      <p><strong>Email:</strong> <em>tu-email@ejemplo.com</em> (reemplaza por tu correo).</p>
+      <p><strong>Teléfono / WhatsApp:</strong> <em>+57 3XX XXX XXXX</em> (opcional).</p>
+    </section>
+  </main>
+
+  <footer>
+    <div>© <strong>Noche Encantada</strong> — Diseño web sencillo creado a partir de tu documento. — <small>Hecho con ❤️</small></div>
+  </footer>
+
+</body>
+</html>
